@@ -68,7 +68,9 @@ print("The Standard deviation of arrival from feeder is %.3F "%SD)
 
 ```
 # Output:
+
    <img width="554" height="227" alt="image" src="https://github.com/user-attachments/assets/e74a8e0b-813f-49e0-a0f2-94b980a9415f" />
+   
 # Result:
   The mean and variance of arrivals of objects from feeder using probability
 distribution are calculated
